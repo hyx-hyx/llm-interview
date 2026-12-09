@@ -1,0 +1,48 @@
+<div align="center">
+
+# 图解大模型面试
+
+**用动画把原理讲到根上**
+
+不背八股。每个机制一个可交互动画，每条知识点配完整追问链。
+
+</div>
+
+## 为什么做这个项目
+
+大模型面试资料大多有两个问题：
+
+- **只给答案，不给机制**——背下来就忘，追问一层就露馅；
+- **只讲结论，不讲代价**——说「用 RAG」，却说不清什么时候不该用。
+
+这个项目用 VitePress + 自研 Vue 动画组件，把每个高频考点做成「可交互演示 + 追问链」：
+先动手建立直觉，再层层追问到边界条件，最后给出一句话的面试口径。
+
+## 章节
+
+| 章节 | 主题 | 状态 |
+| --- | --- | --- |
+| 第一章 | [Token 与上下文窗口](docs/chapters/token.md) | ✅ |
+| 第二章 | 注意力机制 | 🚧 规划中 |
+| 第三章 | RAG 全流程 | 🚧 规划中 |
+| 第四章 | Agent 与 MCP | 🚧 规划中 |
+
+## 本地运行
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # 产物在 docs/.vitepress/dist
+```
+
+## 写一章新内容
+
+1. 在 `docs/chapters/` 新建 Markdown；
+2. 需要交互演示时，在 `docs/.vitepress/theme/components/` 写一个自包含的 `.vue` 组件（`<style scoped>`，使用 VitePress 的 CSS 变量适配深浅色），在 `theme/index.mjs` 注册后即可在 Markdown 中直接使用；
+3. 在 `docs/.vitepress/config.mjs` 的侧边栏登记。
+
+动画组件规范：**交互优先于自动播放**——让读者自己拨参数、看到结果变化，而不是被动看完一段动画。
+
+## License
+
+MIT

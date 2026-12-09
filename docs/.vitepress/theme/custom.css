@@ -1,0 +1,23 @@
+:root {
+  --vp-c-brand-1: #0e9f74;
+  --vp-c-brand-2: #12b886;
+  --vp-c-brand-3: #34e4b0;
+  --vp-c-brand-soft: rgba(52, 228, 176, 0.14);
+}
+
+.dark {
+  --vp-c-brand-1: #34e4b0;
+  --vp-c-brand-2: #2bc79a;
+  --vp-c-brand-3: #1fa983;
+  --vp-c-brand-soft: rgba(52, 228, 176, 0.16);
+}
+
+.dark .tok-demo {
+  background: linear-gradient(160deg, rgba(52, 228, 176, 0.06), rgba(108, 140, 255, 0.05));
+}
+
+.VPHero .name .clip {
+  background: linear-gradient(120deg, #34e4b0, #6c8cff 60%, #ff7ab6);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
