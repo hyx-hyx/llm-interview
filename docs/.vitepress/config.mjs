@@ -4,6 +4,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: '图解大模型面试',
   description: '用动画和图解，把大模型面试题讲到根上',
+  base: process.env.CI ? '/llm-interview/' : '/',
   head: [
     ['meta', { name: 'theme-color', content: '#0b1020' }]
   ],
