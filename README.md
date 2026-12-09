@@ -6,6 +6,8 @@
 
 不背八股。每个机制一个可交互动画，每条知识点配完整追问链。
 
+**[在线阅读](https://hyx-hyx.github.io/llm-interview/)** · **[GitHub 仓库](https://github.com/hyx-hyx/llm-interview)**
+
 </div>
 
 ## 为什么做这个项目
