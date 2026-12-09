@@ -41,6 +41,12 @@ export default defineConfig({
         items: [
           { text: '注意力机制', link: '/chapters/attention' }
         ]
+      },
+      {
+        text: '第三章 · 应用',
+        items: [
+          { text: 'RAG 全流程', link: '/chapters/rag' }
+        ]
       }
     ],
     outline: { level: [2, 3], label: '本页目录' },
