@@ -6,7 +6,7 @@
 
 不背八股。每个机制一个可交互动画，每条知识点配完整追问链。
 
-**[在线阅读](https://hyx-hyx.github.io/llm-interview/)** · **[GitHub 仓库](https://github.com/hyx-hyx/llm-interview)**
+**[在线阅读](https://hyx-hyx.github.io/llm-interview/)** · **[GitHub 仓库](https://github.com/hyx-hyx/llm-interview)** · **[English](README.en.md)**
 
 </div>
 
@@ -26,7 +26,7 @@
 | --- | --- | --- |
 | 第一章 | [Token 与上下文窗口](docs/chapters/token.md) | ✅ |
 | 第二章 | [注意力机制](docs/chapters/attention.md) | ✅ |
-| 第三章 | RAG 全流程 | 🚧 规划中 |
+| 第三章 | [RAG 全流程](docs/chapters/rag.md) | ✅ |
 | 第四章 | Agent 与 MCP | 🚧 规划中 |
 
 ## 本地运行
