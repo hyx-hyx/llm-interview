@@ -1,10 +1,23 @@
 import { defineConfig } from 'vitepress'
+import mathjax3 from 'markdown-it-mathjax3'
 
 export default defineConfig({
   lang: 'zh-CN',
   title: '图解大模型面试',
   description: '用动画和图解，把大模型面试题讲到根上',
   base: process.env.CI ? '/llm-interview/' : '/',
+  markdown: {
+    config: (md) => {
+      md.use(mathjax3)
+    }
+  },
+  vue: {
+    template: {
+      compilerOptions: {
+        isCustomElement: (tag) => tag.startsWith('mjx-')
+      }
+    }
+  },
   head: [
     ['meta', { name: 'theme-color', content: '#0b1020' }]
   ],
@@ -18,6 +31,12 @@ export default defineConfig({
         text: '第一章 · 基础',
         items: [
           { text: 'Token 与上下文窗口', link: '/chapters/token' }
+        ]
+      },
+      {
+        text: '第二章 · 架构',
+        items: [
+          { text: '注意力机制', link: '/chapters/attention' }
         ]
       }
     ],

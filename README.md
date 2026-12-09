@@ -23,7 +23,7 @@
 | 章节 | 主题 | 状态 |
 | --- | --- | --- |
 | 第一章 | [Token 与上下文窗口](docs/chapters/token.md) | ✅ |
-| 第二章 | 注意力机制 | 🚧 规划中 |
+| 第二章 | [注意力机制](docs/chapters/attention.md) | ✅ |
 | 第三章 | RAG 全流程 | 🚧 规划中 |
 | 第四章 | Agent 与 MCP | 🚧 规划中 |
 
