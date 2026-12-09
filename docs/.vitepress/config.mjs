@@ -26,6 +26,9 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '开始阅读', link: '/chapters/token' }
     ],
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/hyx-hyx/llm-interview' }
+    ],
     sidebar: [
       {
         text: '第一章 · 基础',
