@@ -27,7 +27,7 @@
 | 第一章 | [Token 与上下文窗口](docs/chapters/token.md) | ✅ |
 | 第二章 | [注意力机制](docs/chapters/attention.md) | ✅ |
 | 第三章 | [RAG 全流程](docs/chapters/rag.md) | ✅ |
-| 第四章 | Agent 与 MCP | 🚧 规划中 |
+| 第四章 | [Agent 与 MCP](docs/chapters/agent-mcp.md) | ✅ |
 
 ## 本地运行
 
