@@ -47,6 +47,12 @@ export default defineConfig({
         items: [
           { text: 'RAG 全流程', link: '/chapters/rag' }
         ]
+      },
+      {
+        text: '第四章 · 前沿',
+        items: [
+          { text: 'Agent 与 MCP', link: '/chapters/agent-mcp' }
+        ]
       }
     ],
     outline: { level: [2, 3], label: '本页目录' },
