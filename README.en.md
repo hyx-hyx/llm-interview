@@ -26,7 +26,7 @@ This project uses VitePress with hand-written Vue animation components to turn e
 | 1 | [Token & Context Window](docs/chapters/token.md) | Done |
 | 2 | [Attention Mechanism](docs/chapters/attention.md) | Done |
 | 3 | [RAG Pipeline](docs/chapters/rag.md) | Done |
-| 4 | Agents & MCP | Planned |
+| 4 | [Agents & MCP](docs/chapters/agent-mcp.md) | Done |
 
 ## Run locally
 
