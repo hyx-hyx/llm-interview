@@ -39,19 +39,23 @@ export default defineConfig({
       {
         text: '第二章 · 架构',
         items: [
-          { text: '注意力机制', link: '/chapters/attention' }
+          { text: '注意力机制', link: '/chapters/attention' },
+          { text: 'Transformer 全景', link: '/chapters/transformer' }
         ]
       },
       {
         text: '第三章 · 应用',
         items: [
-          { text: 'RAG 全流程', link: '/chapters/rag' }
+          { text: 'RAG 全流程', link: '/chapters/rag' },
+          { text: 'Agent 与 MCP', link: '/chapters/agent-mcp' }
         ]
       },
       {
-        text: '第四章 · 前沿',
+        text: '第四章 · 工程',
         items: [
-          { text: 'Agent 与 MCP', link: '/chapters/agent-mcp' }
+          { text: '采样与解码策略', link: '/chapters/sampling' },
+          { text: '微调与 LoRA', link: '/chapters/finetune' },
+          { text: '推理优化', link: '/chapters/inference' }
         ]
       }
     ],

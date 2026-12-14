@@ -3,6 +3,10 @@ import TokenDemo from './components/TokenDemo.vue'
 import AttentionDemo from './components/AttentionDemo.vue'
 import RagPipeline from './components/RagPipeline.vue'
 import AgentLoopDemo from './components/AgentLoopDemo.vue'
+import SamplingDemo from './components/SamplingDemo.vue'
+import TransformerMap from './components/TransformerMap.vue'
+import LoraDemo from './components/LoraDemo.vue'
+import KvCacheDemo from './components/KvCacheDemo.vue'
 import './custom.css'
 
 export default {
@@ -12,5 +16,9 @@ export default {
     app.component('AttentionDemo', AttentionDemo)
     app.component('RagPipeline', RagPipeline)
     app.component('AgentLoopDemo', AgentLoopDemo)
+    app.component('SamplingDemo', SamplingDemo)
+    app.component('TransformerMap', TransformerMap)
+    app.component('LoraDemo', LoraDemo)
+    app.component('KvCacheDemo', KvCacheDemo)
   }
 }
