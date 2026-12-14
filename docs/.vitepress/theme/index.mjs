@@ -11,6 +11,11 @@ import ContextBudget from './components/ContextBudget.vue'
 import EvalDemo from './components/EvalDemo.vue'
 import MultiAgentDemo from './components/MultiAgentDemo.vue'
 import MultimodalDemo from './components/MultimodalDemo.vue'
+import PromptDemo from './components/PromptDemo.vue'
+import ScalingDemo from './components/ScalingDemo.vue'
+import MoeDemo from './components/MoeDemo.vue'
+import TestTimeDemo from './components/TestTimeDemo.vue'
+import SecurityDemo from './components/SecurityDemo.vue'
 import './custom.css'
 
 export default {
@@ -28,5 +33,10 @@ export default {
     app.component('EvalDemo', EvalDemo)
     app.component('MultiAgentDemo', MultiAgentDemo)
     app.component('MultimodalDemo', MultimodalDemo)
+    app.component('PromptDemo', PromptDemo)
+    app.component('ScalingDemo', ScalingDemo)
+    app.component('MoeDemo', MoeDemo)
+    app.component('TestTimeDemo', TestTimeDemo)
+    app.component('SecurityDemo', SecurityDemo)
   }
 }
