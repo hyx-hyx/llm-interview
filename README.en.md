@@ -24,12 +24,12 @@ This project uses VitePress with hand-written Vue animation components to turn e
 | Chapter | Topic | Status |
 | --- | --- | --- |
 | 1 | [Token & Context Window](docs/chapters/token.md) | Done |
-| 2 | [Attention](docs/chapters/attention.md) · [Transformer Anatomy](docs/chapters/transformer.md) · [Mixture of Experts](docs/chapters/moe.md) | Done |
-| 3 | [Prompt Engineering](docs/chapters/prompt-engineering.md) · [RAG Pipeline](docs/chapters/rag.md) · [Agents & MCP](docs/chapters/agent-mcp.md) · [Multi-Agent](docs/chapters/multi-agent.md) · [Multimodal](docs/chapters/multimodal.md) | Done |
+| 2 | [Attention](docs/chapters/attention.md) · [Transformer Anatomy](docs/chapters/transformer.md) · [Mixture of Experts](docs/chapters/moe.md) · [Long Context & RoPE Extrapolation](docs/chapters/long-context.md) | Done |
+| 3 | [Prompt Engineering](docs/chapters/prompt-engineering.md) · [Embeddings & Retrieval](docs/chapters/embedding-retrieval.md) · [RAG Pipeline](docs/chapters/rag.md) · [Agents & MCP](docs/chapters/agent-mcp.md) · [Multi-Agent](docs/chapters/multi-agent.md) · [Multimodal](docs/chapters/multimodal.md) | Done |
 | 4 | [Sampling & Decoding](docs/chapters/sampling.md) · [Fine-tuning & LoRA](docs/chapters/finetune.md) · [Inference Optimization](docs/chapters/inference.md) · [Context Engineering](docs/chapters/context-engineering.md) · [Evaluation & Observability](docs/chapters/evaluation.md) | Done |
-| 5 | [Pretraining & Scaling Laws](docs/chapters/pretraining.md) · [Reasoning Models & Test-time Compute](docs/chapters/reasoning-models.md) · [Safety & Alignment](docs/chapters/security.md) | Done |
+| 5 | [Pretraining & Scaling Laws](docs/chapters/pretraining.md) · [Alignment: RLHF/DPO/GRPO](docs/chapters/alignment.md) · [Reasoning Models & Test-time Compute](docs/chapters/reasoning-models.md) · [Safety & Alignment](docs/chapters/security.md) | Done |
 
-17 chapters × 17 interactive components, covering the full path from fundamentals to production.
+20 chapters × 20 interactive components, covering the full path from fundamentals to production.
 
 ## Run locally
 
