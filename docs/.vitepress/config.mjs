@@ -41,13 +41,15 @@ export default defineConfig({
         items: [
           { text: '注意力机制', link: '/chapters/attention' },
           { text: 'Transformer 全景', link: '/chapters/transformer' },
-          { text: 'MoE 混合专家', link: '/chapters/moe' }
+          { text: 'MoE 混合专家', link: '/chapters/moe' },
+          { text: '长上下文与位置外推', link: '/chapters/long-context' }
         ]
       },
       {
         text: '第三章 · 应用',
         items: [
           { text: '提示词工程', link: '/chapters/prompt-engineering' },
+          { text: '嵌入与向量检索', link: '/chapters/embedding-retrieval' },
           { text: 'RAG 全流程', link: '/chapters/rag' },
           { text: 'Agent 与 MCP', link: '/chapters/agent-mcp' },
           { text: '多 Agent 协作', link: '/chapters/multi-agent' },
@@ -68,6 +70,7 @@ export default defineConfig({
         text: '第五章 · 训练与前沿',
         items: [
           { text: '预训练与 Scaling Laws', link: '/chapters/pretraining' },
+          { text: '对齐方法：RLHF/DPO/GRPO', link: '/chapters/alignment' },
           { text: '推理模型与 Test-time Compute', link: '/chapters/reasoning-models' },
           { text: '安全与对齐', link: '/chapters/security' }
         ]
