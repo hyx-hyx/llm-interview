@@ -7,6 +7,8 @@ import SamplingDemo from './components/SamplingDemo.vue'
 import TransformerMap from './components/TransformerMap.vue'
 import LoraDemo from './components/LoraDemo.vue'
 import KvCacheDemo from './components/KvCacheDemo.vue'
+import ContextBudget from './components/ContextBudget.vue'
+import EvalDemo from './components/EvalDemo.vue'
 import './custom.css'
 
 export default {
@@ -20,5 +22,7 @@ export default {
     app.component('TransformerMap', TransformerMap)
     app.component('LoraDemo', LoraDemo)
     app.component('KvCacheDemo', KvCacheDemo)
+    app.component('ContextBudget', ContextBudget)
+    app.component('EvalDemo', EvalDemo)
   }
 }

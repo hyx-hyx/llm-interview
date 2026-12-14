@@ -26,9 +26,9 @@ This project uses VitePress with hand-written Vue animation components to turn e
 | 1 | [Token & Context Window](docs/chapters/token.md) | Done |
 | 2 | [Attention](docs/chapters/attention.md) · [Transformer Anatomy](docs/chapters/transformer.md) | Done |
 | 3 | [RAG Pipeline](docs/chapters/rag.md) · [Agents & MCP](docs/chapters/agent-mcp.md) | Done |
-| 4 | [Sampling & Decoding](docs/chapters/sampling.md) · [Fine-tuning & LoRA](docs/chapters/finetune.md) · [Inference Optimization](docs/chapters/inference.md) | Done |
+| 4 | [Sampling & Decoding](docs/chapters/sampling.md) · [Fine-tuning & LoRA](docs/chapters/finetune.md) · [Inference Optimization](docs/chapters/inference.md) · [Context Engineering](docs/chapters/context-engineering.md) · [Evaluation & Observability](docs/chapters/evaluation.md) | Done |
 
-8 chapters × 8 interactive components, covering the full path from fundamentals to production.
+10 chapters × 10 interactive components, covering the full path from fundamentals to production.
 
 ## Run locally
 

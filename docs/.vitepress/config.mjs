@@ -55,7 +55,9 @@ export default defineConfig({
         items: [
           { text: '采样与解码策略', link: '/chapters/sampling' },
           { text: '微调与 LoRA', link: '/chapters/finetune' },
-          { text: '推理优化', link: '/chapters/inference' }
+          { text: '推理优化', link: '/chapters/inference' },
+          { text: '上下文工程', link: '/chapters/context-engineering' },
+          { text: '评估与观测', link: '/chapters/evaluation' }
         ]
       }
     ],
