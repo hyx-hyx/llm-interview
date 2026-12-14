@@ -16,6 +16,9 @@ import ScalingDemo from './components/ScalingDemo.vue'
 import MoeDemo from './components/MoeDemo.vue'
 import TestTimeDemo from './components/TestTimeDemo.vue'
 import SecurityDemo from './components/SecurityDemo.vue'
+import EmbeddingDemo from './components/EmbeddingDemo.vue'
+import LongContextDemo from './components/LongContextDemo.vue'
+import AlignmentDemo from './components/AlignmentDemo.vue'
 import './custom.css'
 
 export default {
@@ -38,5 +41,8 @@ export default {
     app.component('MoeDemo', MoeDemo)
     app.component('TestTimeDemo', TestTimeDemo)
     app.component('SecurityDemo', SecurityDemo)
+    app.component('EmbeddingDemo', EmbeddingDemo)
+    app.component('LongContextDemo', LongContextDemo)
+    app.component('AlignmentDemo', AlignmentDemo)
   }
 }
