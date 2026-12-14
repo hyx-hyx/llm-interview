@@ -3,7 +3,7 @@ layout: home
 hero:
   name: 图解大模型面试
   text: 用动画把原理讲到根上
-  tagline: 12 篇正文 × 12 个交互演示。不背八股，每个机制亲手拨一遍，每条知识点追问到边界。
+  tagline: 17 篇正文 × 17 个交互演示。从 Token 到训练前沿，不背八股，每个机制亲手拨一遍。
   actions:
     - theme: brand
       text: 从第一章开始
