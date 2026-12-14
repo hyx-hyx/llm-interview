@@ -47,7 +47,9 @@ export default defineConfig({
         text: '第三章 · 应用',
         items: [
           { text: 'RAG 全流程', link: '/chapters/rag' },
-          { text: 'Agent 与 MCP', link: '/chapters/agent-mcp' }
+          { text: 'Agent 与 MCP', link: '/chapters/agent-mcp' },
+          { text: '多 Agent 协作', link: '/chapters/multi-agent' },
+          { text: '多模态', link: '/chapters/multimodal' }
         ]
       },
       {

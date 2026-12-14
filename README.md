@@ -26,10 +26,10 @@
 | --- | --- | --- |
 | 第一章 | [Token 与上下文窗口](docs/chapters/token.md) | ✅ |
 | 第二章 | [注意力机制](docs/chapters/attention.md) · [Transformer 全景](docs/chapters/transformer.md) | ✅ |
-| 第三章 | [RAG 全流程](docs/chapters/rag.md) · [Agent 与 MCP](docs/chapters/agent-mcp.md) | ✅ |
+| 第三章 | [RAG 全流程](docs/chapters/rag.md) · [Agent 与 MCP](docs/chapters/agent-mcp.md) · [多 Agent 协作](docs/chapters/multi-agent.md) · [多模态](docs/chapters/multimodal.md) | ✅ |
 | 第四章 | [采样与解码](docs/chapters/sampling.md) · [微调与 LoRA](docs/chapters/finetune.md) · [推理优化](docs/chapters/inference.md) · [上下文工程](docs/chapters/context-engineering.md) · [评估与观测](docs/chapters/evaluation.md) | ✅ |
 
-10 篇正文 × 10 个交互组件，覆盖「基础 → 架构 → 应用 → 工程」完整面试链路。
+12 篇正文 × 12 个交互组件，覆盖「基础 → 架构 → 应用 → 工程」完整面试链路。
 
 ## 本地运行
 

@@ -9,6 +9,8 @@ import LoraDemo from './components/LoraDemo.vue'
 import KvCacheDemo from './components/KvCacheDemo.vue'
 import ContextBudget from './components/ContextBudget.vue'
 import EvalDemo from './components/EvalDemo.vue'
+import MultiAgentDemo from './components/MultiAgentDemo.vue'
+import MultimodalDemo from './components/MultimodalDemo.vue'
 import './custom.css'
 
 export default {
@@ -24,5 +26,7 @@ export default {
     app.component('KvCacheDemo', KvCacheDemo)
     app.component('ContextBudget', ContextBudget)
     app.component('EvalDemo', EvalDemo)
+    app.component('MultiAgentDemo', MultiAgentDemo)
+    app.component('MultimodalDemo', MultimodalDemo)
   }
 }
